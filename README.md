@@ -1,3 +1,5 @@
+Please refer to the solution_readme for the solution approach.
+
 # BhuMe Boundary Take-Home: Starter Kit
 
 The official plot outlines in Maharashtra's land records sit metres off the real fields (an
